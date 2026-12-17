@@ -14,6 +14,21 @@ Das Projekt wurde im Rahmen einer technischen Bewerbungsaufgabe für ein fiktive
 
 Das Dashboard ermöglicht die Anzeige, Suche und Filterung von Leads sowie die Auswertung nach Kampagnen und Plattformen.
 
+## Meta-Berechtigungen und Konfiguration
+
+Für die Integration wurde eine Meta-Entwickler-App im Entwicklungsmodus mit einer Facebook-Testseite und einem Lead-Formular eingerichtet.
+
+Folgende Berechtigungen wurden benötigt:
+
+- `leads_retrieval`: Zum Abrufen der vollständigen Lead-Daten über die Graph API.
+- `pages_manage_metadata`: Zur Verwaltung der Webhook-Abonnements einer Facebook-Seite.
+
+Zusätzlich wurde ein Page Access Token für die API-Abfragen verwendet.
+
+Im Meta Developer Dashboard wurde ein Webhook für das Objekt `Page` und das Feld `leadgen` eingerichtet. Die öffentliche Callback-URL wurde mithilfe von ngrok bereitgestellt.
+
+Der Webhook verwendet einen Verifizierungstoken für die Registrierung und eine HMAC-SHA256-Signaturprüfung zur Validierung eingehender Benachrichtigungen.
+
 ## Meta-Integration und Testumgebung
 
 Das Backend implementiert einen `leadgen`-Webhook einschließlich der Verifizierung eingehender Anfragen und einer HMAC-SHA256-Signaturprüfung. Die Lead-Daten werden über die Meta Graph API abgerufen und anschließend lokal gespeichert.
