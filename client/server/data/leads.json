@@ -1,0 +1,98 @@
+[
+  {
+    "id": "facebook-001",
+    "name": "Anna Müller",
+    "email": "anna.mueller@example.com",
+    "campaign": "Barista Workshop",
+    "created_time": "2026-12-15T14:30:00Z",
+    "source": "facebook"
+  },
+  {
+    "id": "instagram-002",
+    "name": "Lukas Schneider",
+    "email": "lukas.schneider@example.com",
+    "campaign": "Coffee Tasting Experience",
+    "created_time": "2026-12-15T13:45:00Z",
+    "source": "instagram"
+  },
+  {
+    "id": "facebook-003",
+    "name": "Sophie Weber",
+    "email": "sophie.weber@example.com",
+    "campaign": "Barista Workshop",
+    "created_time": "2026-12-15T12:20:00Z",
+    "source": "facebook"
+  },
+  {
+    "id": "instagram-004",
+    "name": "Felix Wagner",
+    "email": "felix.wagner@example.com",
+    "campaign": "Barista Workshop",
+    "created_time": "2026-12-15T10:15:00Z",
+    "source": "instagram"
+  },
+  {
+    "id": "facebook-005",
+    "name": "Emma Fischer",
+    "email": "emma.fischer@example.com",
+    "campaign": "Coffee Tasting Experience",
+    "created_time": "2026-12-14T18:40:00Z",
+    "source": "facebook"
+  },
+  {
+    "id": "instagram-006",
+    "name": "Jonas Hoffmann",
+    "email": "jonas.hoffmann@example.com",
+    "campaign": "Barista Workshop",
+    "created_time": "2026-12-14T16:25:00Z",
+    "source": "instagram"
+  },
+  {
+    "id": "facebook-007",
+    "name": "Laura Becker",
+    "email": "laura.becker@example.com",
+    "campaign": "Coffee Tasting Experience",
+    "created_time": "2026-12-14T14:10:00Z",
+    "source": "facebook"
+  },
+  {
+    "id": "facebook-008",
+    "name": "Max Richter",
+    "email": "max.richter@example.com",
+    "campaign": "Barista Workshop",
+    "created_time": "2026-12-14T11:30:00Z",
+    "source": "facebook"
+  },
+  {
+    "id": "instagram-009",
+    "name": "Mia Klein",
+    "email": "mia.klein@example.com",
+    "campaign": "Coffee Tasting Experience",
+    "created_time": "2026-12-13T17:20:00Z",
+    "source": "instagram"
+  },
+  {
+    "id": "facebook-010",
+    "name": "Paul Wolf",
+    "email": "paul.wolf@example.com",
+    "campaign": "Barista Workshop",
+    "created_time": "2026-12-13T15:05:00Z",
+    "source": "facebook"
+  },
+  {
+    "id": "instagram-011",
+    "name": "Julia Neumann",
+    "email": "julia.neumann@example.com",
+    "campaign": "Coffee Tasting Experience",
+    "created_time": "2026-12-13T12:40:00Z",
+    "source": "instagram"
+  },
+  {
+    "id": "facebook-012",
+    "name": "Leon Schwarz",
+    "email": "leon.schwarz@example.com",
+    "campaign": "Barista Workshop",
+    "created_time": "2026-12-13T09:10:00Z",
+    "source": "facebook"
+  }
+]
